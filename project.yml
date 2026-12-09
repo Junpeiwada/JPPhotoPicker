@@ -42,7 +42,7 @@ targets:
         LSApplicationCategoryType: public.app-category.photography
         NSHumanReadableCopyright: ""
         # Sparkle: 更新フィード（GitHub Pages に置く appcast）
-        SUFeedURL: "https://junpeiwada.github.io/JPPhotoPicker/appcast.xml"
+        SUFeedURL: "https://junpeiwada.com/JPPhotoPicker/appcast.xml"
         # Sparkle: appcast の署名を検証する EdDSA 公開鍵。秘密鍵はキーチェーン（generate_keys --account JPPhotoPicker）と Secret SPARKLE_PRIVATE_KEY
         SUPublicEDKey: "QDpEPkPk7fUWXkpYaAIHZ//hserRslv5hyXdw/jr/kw="
         # 自動確認を既定で有効にする（初回の「自動で確認しますか？」を出さない）。

@@ -52,7 +52,7 @@
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 	<key>SUFeedURL</key>
-	<string>https://junpeiwada.github.io/JPPhotoPicker/appcast.xml</string>
+	<string>https://junpeiwada.com/JPPhotoPicker/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>QDpEPkPk7fUWXkpYaAIHZ//hserRslv5hyXdw/jr/kw=</string>
 	<key>SUScheduledCheckInterval</key>

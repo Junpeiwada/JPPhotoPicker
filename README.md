@@ -6,7 +6,7 @@ Sony α で JPG + ARW を同時記録した写真を、連写ごとにまとめ�
 
 ## ダウンロード
 
-[最新版（GitHub Releases）](https://github.com/Junpeiwada/JPPhotoPicker/releases/latest) から zip を落として展開し、`JPPhotoPicker.app` をアプリケーションフォルダへ入れる。紹介ページは <https://junpeiwada.github.io/JPPhotoPicker/>。
+[最新版（GitHub Releases）](https://github.com/Junpeiwada/JPPhotoPicker/releases/latest) から zip を落として展開し、`JPPhotoPicker.app` をアプリケーションフォルダへ入れる。紹介ページは <https://junpeiwada.com/JPPhotoPicker/>。
 
 - Developer ID 署名・公証済みなので、初回起動で警告は出ない
 - 起動のたびに新しい版を確認し、あればアプリ内で更新できる（Sparkle）。アプリメニューの「アップデートを確認…」からも確認できる。起動時の確認は設定画面（⌘,）で止められる
